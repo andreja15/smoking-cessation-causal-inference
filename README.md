@@ -1,6 +1,7 @@
 # smoking-cessation-causal-inference
 
 **Causal Effect of Smoking Cessation on Weight Gain**
+
 R | Regression adjustment | Propensity scores | Inverse probability weighting
 
 **Overview**
