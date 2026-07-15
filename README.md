@@ -24,6 +24,6 @@ Covariate balance was assessed before and after weighting using standardized mea
 
 **Contents**
 
-smoking_weight_causal.R contains the full analysis script. propensity_overlap.png shows propensity score distributions by group. love_plot.png shows covariate balance before and after weighting.
+smoking_weight_causal.R contains the full analysis script.
 Tools: dplyr, ggplot2, survey, cobalt, causaldata
 Data: Hernán MA, Robins JM. Causal Inference: What If. CRC Press, 2020.
